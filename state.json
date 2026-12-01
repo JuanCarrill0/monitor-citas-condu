@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-11-27T11:24:12.048Z",
+  "updatedAt": "2026-12-01T05:00:48.283Z",
   "timeZone": "America/Bogota",
-  "count": 0,
-  "slots": [],
-  "legible": []
+  "count": 3,
+  "slots": [
+    1797624000000,
+    1797678000000,
+    1797685200000
+  ],
+  "legible": [
+    "vie, 18 de dic, 3:00 p. m.",
+    "sáb, 19 de dic, 6:00 a. m.",
+    "sáb, 19 de dic, 8:00 a. m."
+  ]
 }
