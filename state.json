@@ -1,12 +1,10 @@
 {
-  "updatedAt": "2026-12-08T05:02:48.320Z",
+  "updatedAt": "2026-12-08T18:07:58.699Z",
   "timeZone": "America/Bogota",
-  "count": 7,
+  "count": 5,
   "slots": [
     1797465600000,
     1797552000000,
-    1798023600000,
-    1798480800000,
     1798488000000,
     1798495200000,
     1798502400000
@@ -14,8 +12,6 @@
   "legible": [
     "mié, 16 de dic, 7:00 p. m.",
     "jue, 17 de dic, 7:00 p. m.",
-    "mié, 23 de dic, 6:00 a. m.",
-    "lun, 28 de dic, 1:00 p. m.",
     "lun, 28 de dic, 3:00 p. m.",
     "lun, 28 de dic, 5:00 p. m.",
     "lun, 28 de dic, 7:00 p. m."
