@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-12T09:27:04.162Z",
+  "updatedAt": "2026-12-15T18:22:15.650Z",
   "timeZone": "America/Bogota",
-  "count": 0,
-  "slots": [],
-  "legible": []
+  "count": 9,
+  "slots": [
+    1797537600000,
+    1797872400000,
+    1797951600000,
+    1797958800000,
+    1798045200000,
+    1799060400000,
+    1799067600000,
+    1799074800000,
+    1799082000000
+  ],
+  "legible": [
+    "jue, 17 de dic, 3:00 p. m.",
+    "lun, 21 de dic, 12:00 p. m.",
+    "mar, 22 de dic, 10:00 a. m.",
+    "mar, 22 de dic, 12:00 p. m.",
+    "mié, 23 de dic, 12:00 p. m.",
+    "lun, 4 de ene, 6:00 a. m.",
+    "lun, 4 de ene, 8:00 a. m.",
+    "lun, 4 de ene, 10:00 a. m.",
+    "lun, 4 de ene, 12:00 p. m."
+  ]
 }
